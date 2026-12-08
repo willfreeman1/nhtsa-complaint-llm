@@ -1,6 +1,6 @@
 {
   "schema": "nightly_v1",
-  "ran_at": "2026-12-06T20:50:21.313191+00:00",
+  "ran_at": "2026-12-08T02:27:52.850526+00:00",
   "host": "github-actions",
   "cutoff_ldate": "20260826",
   "champion": {
@@ -10,7 +10,7 @@
   },
   "pull": {
     "url": "https://static.nhtsa.gov/odi/ffdd/cmpl/COMPLAINTS_RECEIVED_2025-2026.zip",
-    "last_modified": "Sun, 06 Dec 2026 09:26:18 GMT",
+    "last_modified": "Mon, 07 Dec 2026 09:20:16 GMT",
     "dump_vehicle": 218318,
     "post_cutoff": 33252,
     "new_vehicle": 0,
