@@ -1,6 +1,6 @@
 {
   "schema": "nightly_v1",
-  "ran_at": "2026-12-08T23:43:11.244792+00:00",
+  "ran_at": "2026-12-10T03:29:04.840735+00:00",
   "host": "github-actions",
   "cutoff_ldate": "20260826",
   "champion": {
@@ -10,19 +10,19 @@
   },
   "pull": {
     "url": "https://static.nhtsa.gov/odi/ffdd/cmpl/COMPLAINTS_RECEIVED_2025-2026.zip",
-    "last_modified": "Tue, 08 Dec 2026 09:30:31 GMT",
-    "dump_vehicle": 219366,
-    "post_cutoff": 34300,
-    "new_vehicle": 1048,
-    "ldate_min": "20261202",
-    "ldate_max": "20261206"
+    "last_modified": "Wed, 09 Dec 2026 09:29:28 GMT",
+    "dump_vehicle": 220003,
+    "post_cutoff": 34937,
+    "new_vehicle": 637,
+    "ldate_min": "20261203",
+    "ldate_max": "20261207"
   },
   "score": {
-    "n": 1048,
-    "unknown_rate": 0.05725190839694656,
-    "median_confidence": 0.9856821894645691,
-    "gadget_rate": 0.11354961832061068,
-    "nhtsa_field_agreement": 0.31583969465648853,
+    "n": 637,
+    "unknown_rate": 0.03453689167974882,
+    "median_confidence": 0.9824395179748535,
+    "gadget_rate": 0.10047095761381476,
+    "nhtsa_field_agreement": 0.3704866562009419,
     "nhtsa_field_agreement_is_not_accuracy": true,
     "note": null
   },
@@ -34,8 +34,8 @@
     "partial_month_trips": [
       {
         "month": "202612",
-        "n": 2466,
-        "distance_vs_pool": 0.28821245786152466
+        "n": 3103,
+        "distance_vs_pool": 0.287711625750688
       }
     ],
     "what_this_is": "NHTSA top-level component field on every vehicle filing, from the monthly count table. Not model predictions. Not accuracy."
